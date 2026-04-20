@@ -8,6 +8,9 @@
     "build": "tsc -b && vite build",
     "lint": "eslint .",
     "preview": "vite preview",
+    "dev:rsbuild": "rsbuild dev",
+    "build:rsbuild": "tsc -b && rsbuild build",
+    "preview:rsbuild": "rsbuild preview",
     "mock:gen": "node scripts/gen-mock.mjs && node scripts/gen-mock-bulk.mjs",
     "mock:clean": "rm -rf src/mock && mkdir -p src/mock"
   },
@@ -17,6 +20,8 @@
   },
   "devDependencies": {
     "@eslint/js": "^9.39.4",
+    "@rsbuild/core": "^1.7.5",
+    "@rsbuild/plugin-react": "^1.4.6",
     "@types/node": "^24.12.2",
     "@types/react": "^19.2.14",
     "@types/react-dom": "^19.2.3",
